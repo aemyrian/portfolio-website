@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://ahmedayan.com/</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/logo.png</image:loc>
+            <image:title>Ahmed Ayan - Full Stack Developer Portfolio</image:title>
+            <image:caption>Professional portfolio of Ahmed Ayan, 16-year-old full stack developer from Pakistan</image:caption>
+        </image:image>
+    </url>
+    
+    <!-- Blog Section -->
+    <url>
+        <loc>https://ahmedayan.com/blog.php</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <!-- Dashboard (for admin, lower priority) -->
+    <url>
+        <loc>https://ahmedayan.com/dashboard.php</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    
+    <!-- Contact Handler -->
+    <url>
+        <loc>https://ahmedayan.com/contact.php</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+    <!-- Project Images for SEO -->
+    <url>
+        <loc>https://ahmedayan.com/images/toolsuite.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/toolsuite.png</image:loc>
+            <image:title>Tool Suite - Developer Tools Project</image:title>
+            <image:caption>Comprehensive suite of developer tools with modern interface</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/Fitness-GYM.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Fitness-GYM.png</image:loc>
+            <image:title>Fitness GYM - Gym Management Website</image:title>
+            <image:caption>Modern fitness center website with membership management</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/Vibero.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Vibero.png</image:loc>
+            <image:title>Vibero - Creative Agency Website</image:title>
+            <image:caption>Creative agency website with stunning visuals and portfolio showcase</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/bravosixpicks.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/bravosixpicks.png</image:loc>
+            <image:title>Bravo Six Picks - Sports Analytics Platform</image:title>
+            <image:caption>Sports betting analytics platform with real-time data and predictions</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/Aimmz.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Aimmz.png</image:loc>
+            <image:title>Aimmz - E-commerce Platform</image:title>
+            <image:caption>Advanced e-commerce platform with product filtering and payment integration</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/Edukids.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Edukids.png</image:loc>
+            <image:title>EduKids - Educational Platform for Children</image:title>
+            <image:caption>Interactive learning platform for children with progress tracking</image:caption>
+        </image:image>
+    </url>
+    
+    <!-- Additional project images -->
+    <url>
+        <loc>https://ahmedayan.com/images/Dance-Studio.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Dance-Studio.png</image:loc>
+            <image:title>Dance Studio - Studio Management Website</image:title>
+            <image:caption>Professional dance studio website with class booking system</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/At-Taqwa.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/At-Taqwa.png</image:loc>
+            <image:title>At-Taqwa - Islamic Organization Website</image:title>
+            <image:caption>Islamic organization website with prayer times and community features</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/Lifegood.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/Lifegood.png</image:loc>
+            <image:title>LifeGood - Health and Wellness Platform</image:title>
+            <image:caption>Health and wellness platform with lifestyle tracking and coaching</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/wegambledarisk.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/wegambledarisk.png</image:loc>
+            <image:title>We Gambled A Risk - Gaming Community Platform</image:title>
+            <image:caption>Gaming community platform with user profiles and tournaments</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://ahmedayan.com/images/screencapture-marlonblendo-2023-08-04-18_49_36.png</loc>
+        <lastmod>2024-12-19</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+        <image:image>
+            <image:loc>https://ahmedayan.com/images/screencapture-marlonblendo-2023-08-04-18_49_36.png</image:loc>
+            <image:title>Marlon Blendo - Personal Portfolio Website</image:title>
+            <image:caption>Creative personal portfolio website with project showcase</image:caption>
+        </image:image>
+    </url>
+    
+</urlset> 

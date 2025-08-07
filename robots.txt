@@ -1,0 +1,61 @@
+User-agent: *
+Allow: /
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Block access to sensitive areas
+Disallow: /dashboard.php
+Disallow: /config.php
+Disallow: /free-ai-config.php
+Disallow: /ai-functions.php
+Disallow: /free-ai-functions.php
+Disallow: /*.db$
+Disallow: /images/blog/temp/
+Disallow: /backup/
+Disallow: /admin/
+
+# Allow blog content (important for SEO)
+Allow: /blog.php
+Allow: /blog-post.php
+Allow: /contact.php
+Allow: /images/
+
+# Crawl delay (be respectful)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://ahmedayan.com/sitemap.xml
+
+# Additional instructions for better SEO
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /logo.png
+Allow: /favicon.png
+
+# Allow social media crawlers for better sharing
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Block bad bots that waste resources
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: / 
